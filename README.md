@@ -62,8 +62,8 @@ Welcome to **Smart Crop Recommendations**, a machine learning-powered project de
 ### 📅 Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/smart-crop-recommendations.git
-cd smart-crop-recommendations
+git clone https://github.com/LikhithaReddy19/SmartGrow.git
+cd SmartGrow
 ```
 
 ### 🔧 Step 2: Install Requirements
