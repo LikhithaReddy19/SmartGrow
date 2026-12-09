@@ -106,9 +106,11 @@ streamlit run app.py
 
 ---
 
-## 👨‍💼 Author
+## 👩‍💻 Author
 
-**Aayush Kumar**
+**Bandi Likhitha Reddy**
+
+GitHub: [LikhithaReddy19](https://github.com/LikhithaReddy19)
 
 ---
 
